@@ -2,7 +2,8 @@ package org.example;
 
 import java.util.Arrays;
 
-public class ClosestPair{
+public class ClosestPairММgit checkout -b feature/select
+{
 
     // Структура для представления точки
     public static class Point {
